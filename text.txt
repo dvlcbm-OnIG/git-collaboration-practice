@@ -1,3 +1,0 @@
-dev A:
-    hello hello hello
-    hi hello hi hello
